@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "title": "Интерстеллар",
+    "year": 2014,
+    "genre": ["sci-fi", "drama"],
+    "rating": 8.6,
+    "description": "Экспедиция сквозь червоточину в поисках нового дома для человечества.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_interstellar_trailer"
+  },
+  {
+    "id": 2,
+    "title": "Начало",
+    "year": 2010,
+    "genre": ["sci-fi", "action", "crime"],
+    "rating": 8.8,
+    "description": "Команда специалистов проникает в сны, чтобы украсть или изменить идеи.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_inception_trailer"
+  },
+  {
+    "id": 3,
+    "title": "Тёмный рыцарь",
+    "year": 2008,
+    "genre": ["action", "crime", "drama"],
+    "rating": 9.0,
+    "description": "Бэтмен сталкивается с хаосом, который приносит Джокер.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_dark_knight_trailer"
+  },
+  {
+    "id": 4,
+    "title": "Форрест Гамп",
+    "year": 1994,
+    "genre": ["drama", "romance"],
+    "rating": 8.8,
+    "description": "История простого человека, чья жизнь неожиданно переплетается с эпохой.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_forrest_gump_trailer"
+  },
+  {
+    "id": 5,
+    "title": "Мальчишник в Вегасе",
+    "year": 2009,
+    "genre": ["comedy"],
+    "rating": 7.7,
+    "description": "Друзья пытаются восстановить события безумной ночи в Вегасе.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_hangover_trailer"
+  },
+  {
+    "id": 6,
+    "title": "Побег из Шоушенка",
+    "year": 1994,
+    "genre": ["drama", "crime"],
+    "rating": 9.3,
+    "description": "Несправедливо осуждённый банкир находит смысл и надежду в тюрьме.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_shawshank_trailer"
+  },
+  {
+    "id": 7,
+    "title": "Криминальное чтиво",
+    "year": 1994,
+    "genre": ["crime", "drama"],
+    "rating": 8.9,
+    "description": "Несколько историй из криминального мира переплетаются в один взрывной сюжет.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_pulp_fiction_trailer"
+  },
+  {
+    "id": 8,
+    "title": "Бойцовский клуб",
+    "year": 1999,
+    "genre": ["drama"],
+    "rating": 8.8,
+    "description": "Офисный работник и бунтарь создают подпольный бойцовский клуб.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_fight_club_trailer"
+  },
+  {
+    "id": 9,
+    "title": "Матрица",
+    "year": 1999,
+    "genre": ["sci-fi", "action"],
+    "rating": 8.7,
+    "description": "Хакер узнаёт, что реальность — иллюзия, и присоединяется к сопротивлению.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_matrix_trailer"
+  },
+  {
+    "id": 10,
+    "title": "Гладиатор",
+    "year": 2000,
+    "genre": ["action", "drama"],
+    "rating": 8.5,
+    "description": "Римский полководец становится гладиатором и ищет справедливость.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_gladiator_trailer"
+  },
+  {
+    "id": 11,
+    "title": "Титаник",
+    "year": 1997,
+    "genre": ["romance", "drama"],
+    "rating": 7.9,
+    "description": "Роман на фоне трагедии легендарного лайнера.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_titanic_trailer"
+  },
+  {
+    "id": 12,
+    "title": "Крёстный отец",
+    "year": 1972,
+    "genre": ["crime", "drama"],
+    "rating": 9.2,
+    "description": "Сага о семье мафиози и цене власти.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_godfather_trailer"
+  },
+  {
+    "id": 13,
+    "title": "Крёстный отец 2",
+    "year": 1974,
+    "genre": ["crime", "drama"],
+    "rating": 9.0,
+    "description": "Продолжение истории семьи и путь Майкла к вершине.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_godfather2_trailer"
+  },
+  {
+    "id": 14,
+    "title": "Семь",
+    "year": 1995,
+    "genre": ["crime", "drama"],
+    "rating": 8.6,
+    "description": "Детективы преследуют убийцу, вдохновлённого семью смертными грехами.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_se7en_trailer"
+  },
+  {
+    "id": 15,
+    "title": "Молчание ягнят",
+    "year": 1991,
+    "genre": ["crime", "drama", "horror"],
+    "rating": 8.6,
+    "description": "Агент ФБР обращается к гениальному маньяку, чтобы поймать другого убийцу.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_silence_lambs_trailer"
+  },
+  {
+    "id": 16,
+    "title": "Джокер",
+    "year": 2019,
+    "genre": ["crime", "drama"],
+    "rating": 8.4,
+    "description": "Трагическая история превращения человека в символ хаоса.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_joker_trailer"
+  },
+  {
+    "id": 17,
+    "title": "Паразиты",
+    "year": 2019,
+    "genre": ["drama", "crime"],
+    "rating": 8.5,
+    "description": "Бедная семья постепенно проникает в жизнь богатых — и всё идёт не так.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_parasite_trailer"
+  },
+  {
+    "id": 18,
+    "title": "Одержимость",
+    "year": 2014,
+    "genre": ["drama"],
+    "rating": 8.5,
+    "description": "Молодой барабанщик сталкивается с жестоким наставником на пути к совершенству.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_whiplash_trailer"
+  },
+  {
+    "id": 19,
+    "title": "Отель «Гранд Будапешт»",
+    "year": 2014,
+    "genre": ["comedy", "drama"],
+    "rating": 8.1,
+    "description": "Приключения консьержа и его ученика в причудливой Европе.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_gbh_trailer"
+  },
+  {
+    "id": 20,
+    "title": "Волк с Уолл-стрит",
+    "year": 2013,
+    "genre": ["comedy", "crime", "drama"],
+    "rating": 8.2,
+    "description": "История взлёта и падения брокера, живущего на полной скорости.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_wolf_wallstreet_trailer"
+  },
+  {
+    "id": 21,
+    "title": "Джон Уик",
+    "year": 2014,
+    "genre": ["action", "crime"],
+    "rating": 7.4,
+    "description": "Бывший киллер возвращается в дело после личной трагедии.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_john_wick_trailer"
+  },
+  {
+    "id": 22,
+    "title": "Безумный Макс: Дорога ярости",
+    "year": 2015,
+    "genre": ["action", "sci-fi"],
+    "rating": 8.1,
+    "description": "Безумная погоня по пустошам в мире постапокалипсиса.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_madmax_trailer"
+  },
+  {
+    "id": 23,
+    "title": "Бегущий по лезвию 2049",
+    "year": 2017,
+    "genre": ["sci-fi", "drama", "action"],
+    "rating": 8.0,
+    "description": "Офицер Кей раскрывает тайну, способную разрушить хрупкий порядок.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_br2049_trailer"
+  },
+  {
+    "id": 24,
+    "title": "Чужой",
+    "year": 1979,
+    "genre": ["horror", "sci-fi"],
+    "rating": 8.5,
+    "description": "Экипаж космического корабля сталкивается с идеальным хищником.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_alien_trailer"
+  },
+  {
+    "id": 25,
+    "title": "Нечто",
+    "year": 1982,
+    "genre": ["horror", "sci-fi"],
+    "rating": 8.2,
+    "description": "На антарктической базе появляется существо, принимающее чужой облик.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_thing_trailer"
+  },
+  {
+    "id": 26,
+    "title": "Прочь",
+    "year": 2017,
+    "genre": ["horror"],
+    "rating": 7.7,
+    "description": "Знакомство с семьёй девушки оборачивается кошмаром.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_getout_trailer"
+  },
+  {
+    "id": 27,
+    "title": "Оно",
+    "year": 2017,
+    "genre": ["horror"],
+    "rating": 7.3,
+    "description": "Дети объединяются против зла в облике клоуна.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_it_trailer"
+  },
+  {
+    "id": 28,
+    "title": "Заклятие",
+    "year": 2013,
+    "genre": ["horror"],
+    "rating": 7.5,
+    "description": "Семья переезжает в дом с мрачной историей — и начинается ужас.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_conjuring_trailer"
+  },
+  {
+    "id": 29,
+    "title": "Тихое место",
+    "year": 2018,
+    "genre": ["horror", "sci-fi"],
+    "rating": 7.5,
+    "description": "Мир, где любой звук может привлечь смертельных существ.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_quiet_place_trailer"
+  },
+  {
+    "id": 30,
+    "title": "Звонок",
+    "year": 2002,
+    "genre": ["horror"],
+    "rating": 7.1,
+    "description": "Таинственная кассета приносит смерть тем, кто её посмотрел.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_ring_trailer"
+  },
+  {
+    "id": 31,
+    "title": "Ла-Ла Ленд",
+    "year": 2016,
+    "genre": ["romance", "drama", "comedy"],
+    "rating": 8.0,
+    "description": "Музыкант и актриса пытаются сохранить любовь на фоне мечты.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_lalaland_trailer"
+  },
+  {
+    "id": 32,
+    "title": "Дневник памяти",
+    "year": 2004,
+    "genre": ["romance", "drama"],
+    "rating": 7.8,
+    "description": "История любви, которая переживает годы и испытания.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_notebook_trailer"
+  },
+  {
+    "id": 33,
+    "title": "Вечное сияние чистого разума",
+    "year": 2004,
+    "genre": ["romance", "drama", "sci-fi"],
+    "rating": 8.3,
+    "description": "Двое стирают воспоминания друг о друге — но чувства остаются.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_eternal_sunshine_trailer"
+  },
+  {
+    "id": 34,
+    "title": "Она",
+    "year": 2013,
+    "genre": ["romance", "drama", "sci-fi"],
+    "rating": 8.0,
+    "description": "Одинокий мужчина влюбляется в умную операционную систему.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_her_trailer"
+  },
+  {
+    "id": 35,
+    "title": "Безумно богатые азиаты",
+    "year": 2018,
+    "genre": ["romance", "comedy"],
+    "rating": 6.9,
+    "description": "Знакомство с семьёй раскрывает мир роскоши и интриг.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_crazy_rich_asians_trailer"
+  },
+  {
+    "id": 36,
+    "title": "Красотка",
+    "year": 1990,
+    "genre": ["romance", "comedy"],
+    "rating": 7.1,
+    "description": "Случайная встреча меняет жизни двух очень разных людей.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_pretty_woman_trailer"
+  },
+  {
+    "id": 37,
+    "title": "Большой Лебовски",
+    "year": 1998,
+    "genre": ["comedy", "crime"],
+    "rating": 8.1,
+    "description": "Чувак оказывается в центре абсурдной криминальной истории.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_big_lebowski_trailer"
+  },
+  {
+    "id": 38,
+    "title": "SuperПерцы",
+    "year": 2007,
+    "genre": ["comedy"],
+    "rating": 7.6,
+    "description": "Два друга пытаются устроить идеальную вечеринку перед выпуском.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_superbad_trailer"
+  },
+  {
+    "id": 39,
+    "title": "День сурка",
+    "year": 1993,
+    "genre": ["comedy", "romance"],
+    "rating": 8.0,
+    "description": "Один и тот же день повторяется, пока герой не изменится.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_groundhog_day_trailer"
+  },
+  {
+    "id": 40,
+    "title": "Один дома",
+    "year": 1990,
+    "genre": ["comedy"],
+    "rating": 7.7,
+    "description": "Мальчик остаётся один и защищает дом от грабителей.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_home_alone_trailer"
+  },
+  {
+    "id": 41,
+    "title": "Отступники",
+    "year": 2006,
+    "genre": ["crime", "drama"],
+    "rating": 8.5,
+    "description": "Двойная игра: полицейский под прикрытием и «крот» в полиции.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_departed_trailer"
+  },
+  {
+    "id": 42,
+    "title": "Славные парни",
+    "year": 1990,
+    "genre": ["crime", "drama"],
+    "rating": 8.7,
+    "description": "Хроника жизни человека, который мечтал быть гангстером.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_goodfellas_trailer"
+  },
+  {
+    "id": 43,
+    "title": "Престиж",
+    "year": 2006,
+    "genre": ["drama", "sci-fi", "crime"],
+    "rating": 8.5,
+    "description": "Два иллюзиониста превращают соперничество в одержимость.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_prestige_trailer"
+  },
+  {
+    "id": 44,
+    "title": "Джанго освобождённый",
+    "year": 2012,
+    "genre": ["action", "drama"],
+    "rating": 8.4,
+    "description": "Охотник за головами и освобождённый раб идут за справедливостью.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_django_trailer"
+  },
+  {
+    "id": 45,
+    "title": "Спасти рядового Райана",
+    "year": 1998,
+    "genre": ["drama", "action"],
+    "rating": 8.6,
+    "description": "Отряд солдат выполняет опасную миссию во время Второй мировой.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_saving_ryan_trailer"
+  },
+  {
+    "id": 46,
+    "title": "Социальная сеть",
+    "year": 2010,
+    "genre": ["drama", "crime"],
+    "rating": 7.7,
+    "description": "История создания соцсети и конфликтов вокруг неё.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_social_network_trailer"
+  },
+  {
+    "id": 47,
+    "title": "Шоу Трумана",
+    "year": 1998,
+    "genre": ["comedy", "drama"],
+    "rating": 8.2,
+    "description": "Мужчина понимает, что вся его жизнь — телешоу.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_truman_show_trailer"
+  },
+  {
+    "id": 48,
+    "title": "Назад в будущее",
+    "year": 1985,
+    "genre": ["sci-fi", "comedy"],
+    "rating": 8.5,
+    "description": "Подросток попадает в прошлое и рискует изменить будущее.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_back_future_trailer"
+  },
+  {
+    "id": 49,
+    "title": "Терминатор 2: Судный день",
+    "year": 1991,
+    "genre": ["action", "sci-fi"],
+    "rating": 8.6,
+    "description": "Киборг-защитник пытается предотвратить восстание машин.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_t2_trailer"
+  },
+  {
+    "id": 50,
+    "title": "Выживший",
+    "year": 2015,
+    "genre": ["drama", "action"],
+    "rating": 8.0,
+    "description": "Охотник проходит через ад, чтобы выжить и отомстить.",
+    "trailer": "https://www.youtube.com/watch?v=FAKE_revenant_trailer"
+  }
+]
